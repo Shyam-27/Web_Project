@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feedback.xsl"?>
+<feedbacks>
+    <feedback>
+        <username>Shyam Rajan</username>
+        <email>shyam@example.com</email>
+        <message>Loved the toys, great quality!</message>
+        <rating>5</rating>
+    </feedback>
+</feedbacks>

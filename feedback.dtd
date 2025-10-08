@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT feedbacks (feedback+)>
+<!ELEMENT feedback (username, email, message, rating)>
+<!ELEMENT username (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT message (#PCDATA)>
+<!ELEMENT rating (#PCDATA)>
